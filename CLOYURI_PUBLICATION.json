@@ -1,0 +1,45 @@
+{
+  "path": "vendor/xiaomi/camera",
+  "repository": "cloyuri_android_vendor_xiaomi_camera",
+  "source_revision": "44ef32a6464e324833fdb5fc1b88359532b26a28",
+  "history": "current source snapshot; upstream ancestry is not included",
+  "excluded_files": [
+    {
+      "path": "proprietary/system/lib64/libcamera_algoup_jni.xiaomi.so",
+      "git_blob": "143710c1f7f12a3ac17d7f404fdcfde986bb7eb6",
+      "size": 143361,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "proprietary/system/lib64/libcamera_mianode_jni.xiaomi.so",
+      "git_blob": "e78f3c4b1a48250bbf3b471832642678a4b3a38b",
+      "size": 147489,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "proprietary/system/lib64/libgui-xiaomi.so",
+      "git_blob": "6ce924c8165072bad95f984a491b99a65ffc46c7",
+      "size": 2034208,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "proprietary/system/lib64/libmicampostproc_client.so",
+      "git_blob": "d91e599614dc40c8685c0ebfd66953364bda31a1",
+      "size": 131448,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "proprietary/system/lib64/vendor.xiaomi.hardware.campostproc@1.0.so",
+      "git_blob": "ae1a1a5a7d60735f06e766438c15e7d7e911848f",
+      "size": 197472,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "proprietary/system/priv-app/MiuiCamera/MiuiCamera.apk",
+      "git_blob": "1a2b862d6bcf31359479c004dfd02cd2ecaafcb2",
+      "size": 200742966,
+      "reason": "oversized binary dependency requiring separate distribution"
+    }
+  ],
+  "verified_upstream_test_keys": []
+}
